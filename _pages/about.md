@@ -26,7 +26,7 @@ latest_posts:
 
 Hi! I'm Cassie!
 
-I'm a second year PhD student at Drexel University, advised by [Prof. Harry Zhang](https://zharry29.github.io/).
+I'm a second year PhD Candidate at Drexel University, advised by [Prof. Harry Zhang](https://zharry29.github.io/).
 
 I received my MSE in Computer and Information Science at the University of Pennsylvania, where I worked with [Prof. Chris Callison-Burch](https://www.cis.upenn.edu/~ccb/). I recevied my BA in Mathematics and Computer Science at Boston University.
 

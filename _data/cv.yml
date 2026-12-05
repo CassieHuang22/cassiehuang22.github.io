@@ -42,7 +42,7 @@ cv:
 
     Research Experience:
       - company: Drexel University
-        position: PhD Student
+        position: PhD Candidate
         location: Philadelphia, PA
         start_date: "2024-09"
         end_date: present
@@ -145,11 +145,8 @@ cv:
         url: https://arxiv.org/abs/2610.21108
 
     Service:
-      - bullet: "Reviewer, [COLM 2025 Workshop AIA](https://sites.google.com/view/aia-workshop/)"
-      - bullet: "Reviewer, [ACL ARR January 2026](https://openreview.net/group?id=aclweb.org/ACL/ARR)"
-      - bullet: "Reviewer, [ACL 2026 Workshop SURGeLLM](https://surgellm.github.io/acl2026/)"
-      - bullet: "Reviewer, [ACL ARR August 2026](https://openreview.net/group?id=aclweb.org/ACL/ARR)"
-
+      - bullet: "Reviewer, [COLM 2025 Workshop AIA](https://sites.google.com/view/aia-workshop/), [ACL ARR January 2026](https://openreview.net/group?id=aclweb.org/ACL/ARR), [ACL 2026 Workshop SURGeLLM](https://surgellm.github.io/acl2026/), [ACL ARR August 2026](https://openreview.net/group?id=aclweb.org/ACL/ARR), [ACL ARR October 2026](https://openreview.net/group?id=aclweb.org/ACL/ARR)"
+    
     Teaching:
       - bullet: "Course Assistant, CS237: Probability in Computing, Boston University, Fall 2021, Spring 2022"
       - bullet: "Teaching Assistant, CIS5210: Artificial Intelligence , University of Pennsylvania, Fall 2023, Fall 2024, Spring 2025"
